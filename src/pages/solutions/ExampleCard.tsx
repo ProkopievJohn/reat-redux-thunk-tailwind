@@ -41,6 +41,7 @@ function ExampleCard({ example }: ExampleCardProps) {
           </pre>
         </div>
       </div>
+      {example.Demo && <example.Demo />}
     </article>
   )
 }

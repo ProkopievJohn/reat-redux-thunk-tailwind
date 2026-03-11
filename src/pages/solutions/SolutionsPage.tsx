@@ -1,5 +1,5 @@
 import ExampleCard from './ExampleCard'
-import { examples } from './examples'
+import { examples } from './examples/index'
 
 function SolutionsPage() {
   return (
